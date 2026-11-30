@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kaabong Ghetto Youth SACCO - Save, Grow and Prosper together.">
+  <title>Kaabong Ghetto Youth SACCO | Save • Grow • Prosper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a class="brand" href="#home" aria-label="Kaabong Youth SACCO home">
+        <span class="brand-mark">KY</span>
+        <span><strong>Kaabong Ghetto Youth</strong><small>SACCO</small><em>Save • Grow • Prosper</em></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#calculator">Loan Calculator</a>
+        <a href="#membership">Membership</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO KAABONG</p>
+          <h1>Kaabong Ghetto Youth <span>SACCO</span></h1>
+          <p class="hero-text">Saving today for a stronger and financially independent tomorrow.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#membership">Become a Member <span>→</span></a>
+            <a class="btn btn-light" href="#about">Learn More</a>
+          </div>
+          <div class="hero-points">
+            <span>✓ Affordable loans</span>
+            <span>✓ Youth empowerment</span>
+            <span>✓ Financial education</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="people-art" aria-hidden="true">
+              <div class="person p1"></div><div class="person p2"></div>
+              <div class="person p3"></div><div class="person p4"></div>
+            </div>
+            <div class="goal-card">
+              <span class="target">◎</span>
+              <h3>Our Goal</h3>
+              <p>To empower youth members through savings, affordable loans and financial education.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>500</strong><span>Members</span></div>
+        <div><strong>100</strong><span>Loans Issued</span></div>
+        <div><strong>50</strong><span>Projects Supported</span></div>
+        <div><strong>5</strong><span>Years of Service</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHO WE ARE</p>
+          <h2>About Our SACCO</h2>
+          <p>Building financial confidence and opportunity for young people in Kaabong.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card image-placeholder">
+            <div class="building">KY</div>
+            <h3>Kaabong Youth SACCO</h3>
+            <p>Community-based financial organization for savings, credit and growth.</p>
+          </div>
+          <div class="about-card">
+            <h3>🎯 Our Mission</h3>
+            <p>Kaabong Youth SACCO is a community-based financial organization that encourages members to save and access affordable credit.</p>
+            <a href="#membership" class="text-link">Join the movement →</a>
+          </div>
+          <div class="about-card">
+            <h3>💎 Our Values</h3>
+            <ul class="check-list">
+              <li>Integrity</li><li>Transparency</li><li>Accountability</li>
+              <li>Unity</li><li>Community Development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT WE OFFER</p>
+          <h2>Our Services</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><div class="icon">💰</div><h3>Savings</h3><p>Save regularly and build wealth for your future.</p></article>
+          <article class="service-card"><div class="icon">🤝</div><h3>Loans</h3><p>Access affordable credit for personal and business needs.</p></article>
+          <article class="service-card"><div class="icon">📖</div><h3>Financial Education</h3><p>Learn practical skills for better financial decisions.</p></article>
+          <article class="service-card"><div class="icon">👥</div><h3>Member Support</h3><p>Friendly guidance for every stage of your financial journey.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calculator-section" id="calculator">
+      <div class="container calculator-grid">
+        <div>
+          <p class="eyebrow">PLAN YOUR LOAN</p>
+          <h2>Loan Calculator</h2>
+          <p>Estimate your repayment using the simple calculator below.</p>
+        </div>
+        <form class="calculator-card" id="loanForm">
+          <label>Loan Amount (UGX)
+            <input type="number" id="loanAmount" value="1000000" min="1000" step="1000" required>
+          </label>
+          <label>Interest Rate (%)
+            <input type="number" id="interestRate" value="10" min="0" step="0.1" required>
+          </label>
+          <label>Loan Period (Months)
+            <input type="number" id="loanPeriod" value="12" min="1" step="1" required>
+          </label>
+          <button class="btn btn-primary" type="submit">Calculate Loan</button>
+          <div class="result" id="loanResult">
+            <p>Loan Amount: <strong>UGX 1,000,000</strong></p>
+            <p>Interest: <strong>UGX 100,000</strong></p>
+            <p>Total Repayment: <strong>UGX 1,100,000</strong></p>
+            <p>Monthly Payment: <strong>UGX 91,667</strong></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="membership">
+      <div class="container membership-grid">
+        <div>
+          <p class="eyebrow">JOIN US</p>
+          <h2>Become a Member</h2>
+          <p>Start your journey toward stronger savings, responsible borrowing and financial independence.</p>
+          <div class="mini-benefits"><span>✓ Save safely</span><span>✓ Access credit</span><span>✓ Learn & grow</span></div>
+        </div>
+        <form class="member-form" id="memberForm">
+          <label>Full Name<input type="text" id="fullName" required placeholder="Enter your full name"></label>
+          <label>Phone Number<input type="tel" id="phone" required placeholder="+256 XXX XXX XXX"></label>
+          <label>Village / Location<input type="text" id="location" required placeholder="Your location"></label>
+          <button class="btn btn-primary" type="submit">Submit Application</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>Contact Us</h2>
+          <div class="contact-list">
+            <p><strong>📍 Location</strong><br>Kaabong, Karamoja, Uganda</p>
+            <p><strong>📞 Phone</strong><br>+256 XXX XXX XXX</p>
+            <p><strong>✉ Email</strong><br>info@kaabongyouthsacco.ug</p>
+            <p><strong>🕒 Office Hours</strong><br>Monday - Friday, 8:00 AM - 5:00 PM</p>
+          </div>
+        </div>
+        <div class="map-card" aria-label="Kaabong location map">
+          <div class="map-pin">📍</div>
+          <strong>KAABONG</strong>
+          <span>Karamoja, Uganda</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Kaabong Youth SACCO <span class="divider">|</span> Community • Savings • Growth</p>
+      <div class="socials"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="WhatsApp">◉</a><a href="#" aria-label="YouTube">▶</a></div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
